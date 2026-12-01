@@ -105,13 +105,9 @@ The SQL section includes:
 
 ### Executive Dashboard
 
-(Add Screenshot)
-
 ---
 
 ### Sales & Supplier Analysis
-
-(Add Screenshot)
 
 ---
 
@@ -127,4 +123,4 @@ The SQL section includes:
 
 ## 👨‍💻 Author
 
-Pavan Kumar D
+Sreeya V
